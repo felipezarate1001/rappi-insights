@@ -3,6 +3,8 @@
 Dashboard analítico + asistente conversacional con IA para explorar la disponibilidad histórica de tiendas.
 Prueba técnica **RappiMakers 2026 – AI-Powered Dashboard**. Proyecto independiente: no es un producto oficial de Rappi.
 
+**Demo en vivo:** <https://rappi-insights.vercel.app> · **Repositorio:** <https://github.com/felipezarate1001/rappi-insights>
+
 - **Visión general**: KPIs, evolución temporal con línea base y zonas de caída, mapa de calor día × hora, tiempo en caída por hora, disponibilidad diaria, hallazgos automáticos y resumen diario exportable.
 - **Análisis de caídas**: registro de incidentes con búsqueda, ordenamiento, filtro por severidad, paginación, exportación CSV y detalle lateral minuto a minuto.
 - **Rappi AI**: chatbot con streaming que responde en lenguaje natural ejecutando **consultas reales y parametrizadas** sobre PostgreSQL, con memoria conversacional, gráficos/tablas dentro del chat e historial persistente por visitante.
