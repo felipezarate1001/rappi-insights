@@ -1,0 +1,11 @@
+# Nunca subir a Vercel: dependencias, compilados, datos de la prueba ni secretos locales
+node_modules
+.next
+.pglite
+data
+.env
+.env.*
+!.env.example
+eval-results.json
+*.zip
+*.tsbuildinfo
